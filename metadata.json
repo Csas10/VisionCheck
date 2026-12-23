@@ -1,0 +1,11 @@
+{
+  "name": "Sentinel AI - Segurança Residencial",
+  "description": "Sistema de segurança residencial inteligente com monitoramento em tempo real, integração de sensores IoT e análise de ameaças baseada em IA (Gemini).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
